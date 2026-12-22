@@ -36,7 +36,6 @@ dim_hosts - Historical host profile changes
 dim_listings - Historical listing changes
 
 
-📁 Project Structure
 AWS_DBT_Snowflake/
 ├── README.md                           # This file
 ├── pyproject.toml                      # Python dependencies
@@ -95,7 +94,7 @@ AWS_DBT_Snowflake/
     │
     └── seeds/                          # Static reference data
 
-    Installation
+Installation
 Clone the Repository
 
 git clone <repository-url>
